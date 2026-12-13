@@ -3,9 +3,9 @@
 import os
 
 LINE = (
-    "Grandma's Sunday pot roast only tastes like home because she swore "
-    "softly in Polish while jamming eight cloves of garlic directly into "
-    "the meat before the sear."
+    "Dad's crispy pork belly tastes like home because he spoons "
+    "smoking-hot fat over the skin at the table until it crackles like "
+    "applause, and we sit forks-up, waiting for the pork's permission."
 )
 
 
