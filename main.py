@@ -3,9 +3,9 @@
 import os
 
 LINE = (
-    "Mum's chicken soup tastes like home because she fries the onion skins "
-    "in butter until they crackle, then fishes them out before anyone can "
-    "accuse her of having a recipe."
+    "Grandma's Sunday pot roast only tastes like home because she swore "
+    "softly in Polish while jamming eight cloves of garlic directly into "
+    "the meat before the sear."
 )
 
 
